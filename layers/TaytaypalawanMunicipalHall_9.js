@@ -1,0 +1,1 @@
+var json_TaytaypalawanMunicipalHall_9 = {"type":"FeatureCollection","name":"TaytaypalawanMunicipalHall_9","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"5"},"geometry":{"type":"Point","coordinates":[119.518292009598255,10.824972588873827]}}]}

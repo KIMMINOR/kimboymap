@@ -1,0 +1,1 @@
+var json_JulioArzagaElementarySchool_16 = {"type":"FeatureCollection","name":"JulioArzagaElementarySchool_16","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"8"},"geometry":{"type":"Point","coordinates":[119.518588824324638,10.823392190676493]}}]}

@@ -1,0 +1,1 @@
+var json_DNRCENROTaytayPalawan_6 = {"type":"FeatureCollection","name":"DNRCENROTaytayPalawan_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"13"},"geometry":{"type":"Point","coordinates":[119.512224220945299,10.824806003300953]}}]}

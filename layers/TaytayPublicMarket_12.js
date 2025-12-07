@@ -1,0 +1,1 @@
+var json_TaytayPublicMarket_12 = {"type":"FeatureCollection","name":"TaytayPublicMarket_12","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"9"},"geometry":{"type":"Point","coordinates":[119.515570729815408,10.82591688828181]}}]}

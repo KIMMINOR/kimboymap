@@ -1,0 +1,1 @@
+var json_HappyGo_15 = {"type":"FeatureCollection","name":"HappyGo_15","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"10"},"geometry":{"type":"Point","coordinates":[119.515782750760422,10.827384880518409]}}]}

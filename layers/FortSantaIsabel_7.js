@@ -1,0 +1,1 @@
+var json_FortSantaIsabel_7 = {"type":"FeatureCollection","name":"FortSantaIsabel_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"2"},"geometry":{"type":"Point","coordinates":[119.517729723868371,10.828322313094073]}}]}

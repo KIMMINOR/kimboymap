@@ -1,0 +1,1 @@
+var json_SantaMonicaParishChurch_14 = {"type":"FeatureCollection","name":"SantaMonicaParishChurch_14","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"6"},"geometry":{"type":"Point","coordinates":[119.517901442336139,10.826458162020002]}}]}

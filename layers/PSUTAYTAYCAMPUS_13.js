@@ -1,0 +1,1 @@
+var json_PSUTAYTAYCAMPUS_13 = {"type":"FeatureCollection","name":"PSUTAYTAYCAMPUS_13","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"7"},"geometry":{"type":"Point","coordinates":[119.518161820510926,10.82162908211853]}}]}

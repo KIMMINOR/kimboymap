@@ -1,0 +1,1 @@
+var json_BarangayHallBarangayPoblacion_3 = {"type":"FeatureCollection","name":"BarangayHallBarangayPoblacion_3","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"12"},"geometry":{"type":"Point","coordinates":[119.515161428631188,10.824702306426909]}}]}
